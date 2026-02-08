@@ -1,0 +1,60 @@
+.city {
+	background-image: url("city building.jpg");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	padding: 30%
+}
+
+#rain {
+	background-image: url("rain.jpg");
+	background-size: cover;
+	background-attachment: fixed;
+	padding: 10%;
+}
+
+#building {
+	background-image: url("building.jpg");
+	background-size: cover;
+	background-attachment: fixed;
+	padding: 10%;
+}
+
+.black {
+	background-color: black;
+	color: #ffffff;
+	font-size: 40px;
+	height: 50px;
+	width: 140%;
+}
+
+.white {
+	color: #ffffff;
+	font-size: 37px;
+}
+
+.last {
+	background-color: black;
+	color: #ffffff;
+	font-size: 40px;
+	height: 50px;
+	width: 110%;
+}
+
+#gray {
+	background-color: #d9d9d9;
+	padding: 3%;
+	font-size: 19px;
+}
+
+.text {
+	background-color: black;
+	color: white;
+	padding: 3%;
+	font-size: 19px;
+}
+
+body {
+	opacity: 0.7;
+	font-family: Lato, sans-serif;
+}
